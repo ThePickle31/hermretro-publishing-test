@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "id": "66106610661066106610661066106610",
+  "title": "Hello Color",
+  "tagline": "Test the buttons on a Game Boy Color.",
+  "description": "HermRetro contribution workflow test using the Hello Color demo.",
+  "genres": [
+    "Arcade"
+  ],
+  "cover": "cover.png",
+  "gameVersion": "0.1.0",
+  "rom": "build/game.gbc",
+  "romSha256": "38da4ad04ae6a0fc75c536e0672bc1176b16194953167b629d6e115f742b89fa",
+  "kind": "gbdk",
+  "format": 2
+}
