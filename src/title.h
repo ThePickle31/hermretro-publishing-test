@@ -1,1 +1,1 @@
-#define TITLE "  MODRETRO CHROMATIC"
+#define TITLE "  HELLO COLOR"
