@@ -1,1 +1,1 @@
-#define TITLE "  HELLO COLOR"
+#define TITLE "  HELLO COLOR TEST"
